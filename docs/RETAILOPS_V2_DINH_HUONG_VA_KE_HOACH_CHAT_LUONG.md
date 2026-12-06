@@ -49,7 +49,7 @@ Một số nguồn nghiên cứu cung cấp bối cảnh:
 
 | Nguồn                                                                              | Kết quả được công bố                                                                                                                                                           | Ý nghĩa đối với định hướng                                               |
 |------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| **VCCI – Khảo sát hộ kinh doanh năm 2026**                                         | Khảo sát 1.001 hộ kinh doanh tại 34 tỉnh, thành. Có 81,5% hộ cho biết doanh thu giảm trong năm 2025; 73,7% cho biết chỉ có lãi ít; 59,3% gặp khó khăn về đầu vào.              | Cho thấy áp lực về doanh thu, lợi nhuận và chi phí hàng hóa đầu vào.     |
+| **VCCI – Khảo sát hộ kinh doanh năm 2026**                                         | Khảo sát thu thập phản hồi của 1.001 hộ kinh doanh tại 34 tỉnh, thành từ tháng 02 đến tháng 04/2026. Trong năm 2025, 81,5% hộ ghi nhận doanh thu giảm; 73,7% ở mức “lãi ít”; 59,3% đánh giá khó khăn đầu vào ở mức “ảnh hưởng lớn/nghiêm trọng”.              | Cho thấy áp lực về doanh thu, lợi nhuận và chi phí hàng hóa đầu vào.     |
 | **CARE – Nghiên cứu hành vi tài chính của cơ sở kinh doanh siêu nhỏ tại Việt Nam** | Nghiên cứu nêu tình trạng vùng đệm tiền mặt mỏng, lập kế hoạch tài chính mang tính phản ứng và dữ liệu ghi chép phân tán giữa sổ giấy, điện thoại, trí nhớ hoặc nhiều công cụ. | Gợi ý giá trị của dữ liệu kinh doanh tập trung, nhất quán và dễ tra cứu. |
 
 **Giới hạn của bằng chứng:** Các nghiên cứu trên phản ánh bối cảnh kinh
@@ -412,8 +412,7 @@ toàn bộ V1.0.
 2.  **VCCI**, [Báo cáo Kinh tế tư nhân Việt Nam 2025 và kết quả khảo sát
     hộ kinh
     doanh](https://api.vcci.com.vn/storage/filesvcci/6a06e39373a14.pdf),
-    khảo sát 1.001 hộ kinh doanh tại 34 tỉnh, thành từ tháng 02 đến
-    tháng 04/2026.
+    xem mục 3.2.2 (trang báo cáo 82) về kết quả lãi/lỗ và biến động doanh thu; mục 3.2.3 (trang báo cáo 84) về khó khăn đầu vào.
 3.  **CARE in Vietnam**, [Small Book, Big Change: A Study of Financial
     Behaviors among Microbusinesses in
     Vietnam](https://www.care.org.vn/en/microbusinesses-manage-finance/),
